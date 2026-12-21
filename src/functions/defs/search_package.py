@@ -1,7 +1,7 @@
 import json
 import os
-from functions.classes.package.package import Package
-from config.path.path import db_repo
+from src.functions.classes.package.package import Package
+from src.config.path.path import db_repo
 
 def search_package(package_name: str):
     """

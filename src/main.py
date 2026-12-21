@@ -1,7 +1,7 @@
-from functions.classes.package.package import Package
-from functions.classes.api.ask import ask_y_n_with_default
-from functions.defs.search_package import search_package
-from config.app.version import version
+from src.functions.classes.package.package import Package
+from src.functions.classes.api.ask import ask_y_n_with_default
+from src.functions.defs.search_package import search_package
+from src.config.app.version import version
 import argparse
 
 def main():

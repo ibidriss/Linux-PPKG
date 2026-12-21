@@ -1,6 +1,6 @@
-from config.path.path import db_installed_app
-from functions.classes.api.ver_os import os_is_windows
-from functions.classes.api.ask import ask_y_n_with_default
+from src.config.path.path import db_installed_app
+from src.functions.classes.api.ver_os import os_is_windows
+from src.functions.classes.api.ask import ask_y_n_with_default
 import requests
 import hashlib
 import zipfile
