@@ -13,7 +13,7 @@ Yep, yet another tiny package manager in Python for Linux that's worse than all 
 That's about it—what else could I even add?
 
 ## See what the latest version can do
-[Latest Linux PPKG](https://github.com/ibidriss/Linux-PPKG/)
+[Latest Linux PPKG](https://github.com/ibidriss/Linux-PPKG/blob/main/VERSION.md)
 
 ## Links
 
