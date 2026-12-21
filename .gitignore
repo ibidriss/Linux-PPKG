@@ -5,6 +5,10 @@ __pycache__/
 
 .env
 *.local
+*.zip
+
+build/
+main.spec
 
 .DS_Store
 Thumbs.db

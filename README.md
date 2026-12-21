@@ -12,6 +12,16 @@ Yep, yet another tiny package manager in Python for Linux that's worse than all 
 
 That's about it—what else could I even add?
 
+## If you want to build it yourself
+
+```bash
+git clone https://github.com/ibidriss/Linux-PPKG.git
+cd Linux-PPKG
+chmod +x build.sh
+./build.sh
+```
+
+
 ## See what the latest version can do
 [Latest Linux PPKG](https://github.com/ibidriss/Linux-PPKG/blob/main/VERSION.md)
 
