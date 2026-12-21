@@ -1,0 +1,13 @@
+[
+    {
+        "name": "htop",
+        "version": "3.3.0-2",
+        "description": "Interactive process viewer",
+        "author": "T.J. Townsend <blakkheim@archlinux.org>",
+        "download_url": "https://mon-repo.fr/htop-3.3.0-2.zip",
+        "license": "GPL",
+        "sha256": "9fed73017844a475a157fee0cb2c2876384f65cf6170626a1675a5911f3d8a6e0",
+        "path": "/",
+        "custom_commands": ["echo 'temporary'", "sudo chmod +x '/usr/bin/htop'"]
+    }
+]
