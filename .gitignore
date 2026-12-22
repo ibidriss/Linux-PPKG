@@ -1,11 +1,13 @@
 dist/
 .venv/
 *.py[cod]
+*__pycache__/
 __pycache__/
 
 .env
 *.local
 *.zip
+*.pyc
 
 build/
 main.spec
