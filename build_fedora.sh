@@ -1,8 +1,10 @@
 #!/bin/bash
 set -e
 
+echo "==== Fedora 'Linux PPKG' installer ===="
+
 echo "=== Installing Dependencies ==="
-sudo pacman -Sy --noconfirm --needed python python-pip python-virtualenv binutils
+sudo dnf install python3 python3-pip python3-virtualenv binutils
 
 echo "=== Create Venv Environement for Python ==="
 python -m venv .build_venv
