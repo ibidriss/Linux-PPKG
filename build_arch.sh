@@ -15,7 +15,7 @@ pip install --upgrade pip
 pip install pyinstaller requests
 
 echo "=== Compiling LPPKG ==="
-pyinstaller "./src/main.py" --onefile --name "lppkg"
+pyinstaller --onefile --name "lppkg" --paths . ./src/main.py
 
 deactivate
 rm -rf .build_venv
